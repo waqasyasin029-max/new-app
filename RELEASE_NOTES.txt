@@ -1,1 +1,1 @@
-PDF report mein Urdu ab "????" ki jagah sahi Nastaliq mein (naam, kharche ka naam, category, account)
+Onboarding (shuru ke intro pages) ab default English mein; upar wale switch se Urdu chuno to Urdu mein
